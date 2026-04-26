@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-26T15:13:11 IST" name="Suite" finished-at="2026-04-26T15:13:22 IST" duration-ms="10427">
+    <groups>
+    </groups>
+    <test started-at="2026-04-26T15:13:11 IST" name="Test" finished-at="2026-04-26T15:13:22 IST" duration-ms="10427">
+      <class name="Test.TC_ValidScenarios">
+        <test-method is-config="true" signature="Report()[pri:0, instance:Test.TC_ValidScenarios@14008db3]" started-at="2026-04-26T15:13:11 IST" name="Report" finished-at="2026-04-26T15:13:11 IST" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Report -->
+        <test-method is-config="true" signature="Setup()[pri:0, instance:Test.TC_ValidScenarios@14008db3]" started-at="2026-04-26T15:13:11 IST" name="Setup" finished-at="2026-04-26T15:13:14 IST" duration-ms="2792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="TC_ChooseFlight()[pri:0, instance:Test.TC_ValidScenarios@14008db3]" started-at="2026-04-26T15:13:14 IST" name="TC_ChooseFlight" finished-at="2026-04-26T15:13:14 IST" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_ChooseFlight -->
+        <test-method is-config="true" signature="Close()[pri:0, instance:Test.TC_ValidScenarios@14008db3]" started-at="2026-04-26T15:13:14 IST" name="Close" finished-at="2026-04-26T15:13:14 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Close -->
+        <test-method is-config="true" signature="Setup()[pri:0, instance:Test.TC_ValidScenarios@14008db3]" started-at="2026-04-26T15:13:14 IST" name="Setup" finished-at="2026-04-26T15:13:16 IST" duration-ms="2367" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="TC_HOME()[pri:0, instance:Test.TC_ValidScenarios@14008db3]" started-at="2026-04-26T15:13:16 IST" name="TC_HOME" finished-at="2026-04-26T15:13:22 IST" duration-ms="5169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_HOME -->
+        <test-method is-config="true" signature="Close()[pri:0, instance:Test.TC_ValidScenarios@14008db3]" started-at="2026-04-26T15:13:22 IST" name="Close" finished-at="2026-04-26T15:13:22 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Close -->
+        <test-method is-config="true" signature="Compl_report()[pri:0, instance:Test.TC_ValidScenarios@14008db3]" started-at="2026-04-26T15:13:22 IST" name="Compl_report" finished-at="2026-04-26T15:13:23 IST" duration-ms="1392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Compl_report -->
+      </class> <!-- Test.TC_ValidScenarios -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
